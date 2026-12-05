@@ -48,13 +48,13 @@ A custom-home-builder site draft for Wal Bilt Inc., a Huntsville-area builder si
 - Community lookbooks include Brier Fork Crossing and Sydney School Estates.
 - This is a current draft preview, not a final production domain.
 
-### [Wal Bilt Builder Platform](https://walbilt-platform-prototype.netlify.app/)
+### [Wal Bilt Builder Platform (demo)](https://walbilt-platform-demo.netlify.app/)
 A role-based builder dashboard prototype, laid out for phones and tablets as well as a desk.
 
 - Prototype sign-in: pick a role and enter. No password is required.
 - Seven roles, each with its own view: Owner / Admin (the company at a glance), Superintendent (today, logs, and punch), Office (boards, leads, warranty, and draws), Buyer (their home, progress, and draws), Builder's agent (leads and homes), Outside agent (only their buyer's home, until closing), and Trade (one page from a text, no login).
 - Built around a company overview, selections, and client draws with receipts, with a path to keep and export the files.
-- Uses a read-only copy of the builder's project board. Nothing in the prototype writes back to that board.
+- The public demo runs entirely on fictional sample data (made-up jobs, addresses, people and amounts). Nothing in it connects to a real project board, and nothing is saved outside your browser.
 
 ## Custom skills
 
